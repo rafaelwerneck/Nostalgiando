@@ -28,6 +28,11 @@ Em `aleatoria.html`, o jogador escolhe as categorias e a quantidade de músicas 
 ## Duelo
 Em `duelo.html`, dois jogadores fazem uma rodada cada um, no mesmo computador, com as mesmas músicas em ordens diferentes. Vence quem acertar mais e, no empate, quem levar menos tempo.
 
+## Versão 1.3
+- [x] Músicas e respostas guardadas em um banco de dados SQLite, no lugar do JavaScript.
+- [x] Partida Aleatória: sorteio de músicas sem repetição, com escolha de categorias e quantidade.
+- [x] Duelo: dois jogadores, um depois do outro, competem com as mesmas músicas.
+- [x] Respostas parecidas da mesma categoria não são mais confundidas (Dragon Ball e Dragon Ball Z, por exemplo).
 ## Versão 1.2
 - [X] Melhoria feita por pull requests
 
