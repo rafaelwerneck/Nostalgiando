@@ -359,8 +359,45 @@ footer {
   margin: 1rem auto;
 }
 
-#mensagem {
+#mensagem, .mensagem {
   color: #ccc;
   font-size: 18px;
   text-align: center;
+}
+
+/* Duelo */
+#passagem {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.tabela {
+  max-width: 800px;
+  margin: 1rem auto;
+  padding: 0 10px;
+  overflow-x: auto;
+}
+
+.tabela table {
+  width: 100%;
+  color: #ccc;
+}
+
+.tabela th, .tabela td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #555555;
+}
+
+.tabela th:first-child, .tabela td:first-child {
+  text-align: left;
+}
+
+.tabela small {
+  color: #999;
+}
+
+.acertou {
+  color: #66ff66;
 }
