@@ -4,6 +4,10 @@ Este projeto é inspirado em um jogo que joguei lá pelos anos de 2010. O objeti
 ## Link
 [https://periclessavio.github.io/Nostalgiando/](https://periclessavio.github.io/Nostalgiando/)
 
+## Autores
+- [Péricles S. G. Marques](https://github.com/PericlesSavio): criador do projeto.
+- [Rafael Werneck](https://github.com/rafaelwerneck): melhorias da versão 1.2 e novidades da versão 1.3.
+
 ## O jogo (original) na mídia
 - [G1](https://g1.globo.com/Noticias/Tecnologia/0,,MUL166680-6174,00-WEBGAME+HOMENAGEIA+DESENHOS+ANIMADOS.html)
 - [Olhar Digital](https://www.youtube.com/watch?v=O8BRVvyF9aE)
