@@ -12,6 +12,15 @@ Este projeto é inspirado em um jogo que joguei lá pelos anos de 2010. O objeti
  - HTML
  - CSS + Bootstrap
  - JavaScript
+ - SQLite (lido no navegador com [sql.js](https://sql.js.org))
+
+## Banco de dados
+As músicas ficam em `dados/nostalgiando.db`, que pode ser editado com o [DB Browser for SQLite](https://sqlitebrowser.org):
+- `categorias`: nome da categoria e a pergunta mostrada no campo de resposta.
+- `musicas`: categoria, nome exibido ao acertar e caminhos do áudio e da imagem.
+- `respostas`: respostas aceitas para cada música, uma por linha, em maiúsculas.
+
+Para testar no computador, abra a pasta com um servidor local, como a extensão Live Server do VS Code. Abrir o HTML com dois cliques não funciona, porque o navegador bloqueia a leitura do banco.
 
 ## Versão 1.2
 - [X] Melhoria feita por pull requests

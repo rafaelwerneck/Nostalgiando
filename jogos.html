@@ -21,8 +21,10 @@
     <link href="assets/navbar.css" rel="stylesheet">
 
     <!-- motor-->    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.13.0/sql-wasm.js"></script>
+    <script type="text/javascript" src="assets/banco.js"></script>
     <script type="text/javascript" src="assets/motor.js"></script>
-    <script type="text/javascript" src="assets/jogo_jogos.js"></script>
+    <script type="text/javascript" src="assets/jogo.js"></script>
     
   </head>
   <body>    
@@ -47,8 +49,8 @@
     <!---->
     <div class="container-flex max1500px">
       <h2 class="gradient-text">Jogos</h2>
-      <div id="placar" class="placar">Placar: 0 de 29</div>
-      <modulo class="grid centered"></modulo>      
+      <div id="placar" class="placar">Carregando...</div>
+      <modulo class="grid centered" data-categoria="jogo"></modulo>      
     </div>
 
     <!---->
