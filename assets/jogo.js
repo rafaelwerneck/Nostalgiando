@@ -17,6 +17,13 @@ function criarCartao(musica) {
   );
 }
 
+function mostrarErro(erro, onde) {
+  console.error(erro);
+  $(onde).text(location.protocol === 'file:'
+    ? 'Abra o jogo por um servidor local, como o Live Server do VS Code.'
+    : 'Não foi possível carregar as músicas. Recarregue a página.');
+}
+
 async function iniciar() {
   const modulo = $('modulo');
   try {
@@ -25,12 +32,9 @@ async function iniciar() {
     modulo.append(musicas.map(criarCartao));
     atualizarPlacar();
   } catch (erro) {
-    console.error(erro);
-    $('#placar').text(location.protocol === 'file:'
-      ? 'Abra o jogo por um servidor local, como o Live Server do VS Code.'
-      : 'Não foi possível carregar as músicas. Recarregue a página.');
+    mostrarErro(erro, '#placar');
   }
 }
 
 // o jQuery 2 ignora funções async passadas direto para $()
-$(function () { iniciar(); });
+$(function () { if ($('modulo').data('categoria')) { iniciar(); } });
