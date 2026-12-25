@@ -22,6 +22,9 @@ As músicas ficam em `dados/nostalgiando.db`, que pode ser editado com o [DB Bro
 
 Para testar no computador, abra a pasta com um servidor local, como a extensão Live Server do VS Code. Abrir o HTML com dois cliques não funciona, porque o navegador bloqueia a leitura do banco.
 
+## Partida Aleatória
+Em `aleatoria.html`, o jogador escolhe as categorias e a quantidade de músicas (20 por padrão), que são sorteadas sem repetição.
+
 ## Versão 1.2
 - [X] Melhoria feita por pull requests
 

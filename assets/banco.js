@@ -24,18 +24,19 @@ function consultar(banco, sql, parametros) {
   return linhas;
 }
 
-// Devolve as músicas de uma categoria, cada uma com a lista de respostas aceitas
-async function carregarMusicas(categoria) {
+// Devolve as músicas de uma categoria (ou todas, sem categoria), cada uma com a lista de respostas aceitas
+async function carregarMusicas(categoria = null) {
   const banco = await abrirBanco();
   try {
     const musicas = consultar(banco,
-      `SELECT m.id, m.nome, m.audio, m.imagem, c.pergunta
+      `SELECT m.id, m.nome, m.audio, m.imagem, m.categoria_id,
+              c.nome AS categoria, c.pergunta
          FROM musicas m JOIN categorias c ON c.id = m.categoria_id
-        WHERE c.id = ? ORDER BY m.id`, [categoria]);
+        WHERE ?1 IS NULL OR c.id = ?1 ORDER BY c.nome, m.id`, [categoria]);
     const respostas = consultar(banco,
       `SELECT r.musica_id, r.texto
          FROM respostas r JOIN musicas m ON m.id = r.musica_id
-        WHERE m.categoria_id = ?`, [categoria]);
+        WHERE ?1 IS NULL OR m.categoria_id = ?1`, [categoria]);
 
     for (const musica of musicas) {
       musica.respostas = respostas
