@@ -43,6 +43,12 @@ async function carregarMusicas(categoria = null) {
         .filter((r) => r.musica_id === musica.id)
         .map((r) => r.texto);
     }
+    // respostas das outras músicas da categoria, para não confundir nomes parecidos
+    for (const musica of musicas) {
+      musica.concorrentes = musicas
+        .filter((m) => m.id !== musica.id && m.categoria_id === musica.categoria_id)
+        .flatMap((m) => m.respostas);
+    }
     return musicas;
   } finally {
     banco.close();
