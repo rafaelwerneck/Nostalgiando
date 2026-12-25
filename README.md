@@ -25,6 +25,9 @@ Para testar no computador, abra a pasta com um servidor local, como a extensão 
 ## Partida Aleatória
 Em `aleatoria.html`, o jogador escolhe as categorias e a quantidade de músicas (20 por padrão), que são sorteadas sem repetição.
 
+## Duelo
+Em `duelo.html`, dois jogadores fazem uma rodada cada um, no mesmo computador, com as mesmas músicas em ordens diferentes. Vence quem acertar mais e, no empate, quem levar menos tempo.
+
 ## Versão 1.2
 - [X] Melhoria feita por pull requests
 

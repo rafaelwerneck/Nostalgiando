@@ -31,13 +31,18 @@ function atualizarPlacar() {
   document.getElementById("placar").innerHTML = 'Placar: ' + contador + score;
 }
 
+function semelhanca(texto, respostas) {
+  return Math.max(0, ...respostas.map((y) => diceCoefficient(texto, y)));
+}
+
 // resposta
 function resposta(musica) {
   const input = document.getElementById(`${musica.id}_input`);
-  const x = input.value.toUpperCase();
-  const coef = Math.max(...musica.respostas.map((y) => diceCoefficient(x, y)));
+  const x = input.value.trim().toUpperCase();
+  const coef = semelhanca(x, musica.respostas);
 
-  if (coef >= 0.85 && !input.disabled) {
+  // recusa quando o texto parece mais com outra música (Dragon Ball x Dragon Ball Z)
+  if (coef >= 0.85 && !input.disabled && coef >= semelhanca(x, musica.concorrentes)) {
     input.style.color = '#66ff66';
     input.disabled = true;
     input.value = musica.nome;
