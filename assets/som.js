@@ -5,7 +5,7 @@ var sb = {
         sb.listeners();
     },
     listeners: function () {
-        $("button").click(function (e) {
+        $(document).on("click", "button", function (e) {
             if ($(e.target).hasClass("play")) {
                 sb.play(e);
             } else if ($(e.target).hasClass("stop")) {
